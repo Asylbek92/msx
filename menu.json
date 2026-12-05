@@ -1,3 +1,4 @@
+
 {
   "headline": "Мои ссылки",
   "menu": [
@@ -5,13 +6,17 @@
       "label": "Фильмы",
       "data": "https://asylbek92.github.io/msx/links.json"
     },
-{
+    {
       "label": "TV Kaz",
       "data": "https://msx.benzac.de/services/m3u.php?type=video&headline=TV%20Kaz&url=https://asylbek92.github.io/msx/kaz_tv.m3u"
     },
-        {
+    {
       "label": "ТВ РФ и КЗ",
       "data": "https://msx.benzac.de/services/m3u.php?type=video&headline=TV&url=https://asylbek92.github.io/msx/tv_https.m3u"
+    },
+    {
+      "label": "IPTV MEGA",
+      "data": "https://msx.benzac.de/services/m3u.php?type=video&headline=IPTV%20MEGA&url=https%3A%2F%2Fraw.githubusercontent.com%2FIPTVRU2026%2FIPTVMIR%2Fmain%2FIPTV_MEGA_PLAYLIST.m3u"
     }
   ]
 }
